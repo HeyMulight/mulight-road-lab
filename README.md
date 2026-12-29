@@ -1,3 +1,5 @@
+<img src="branding/readme.png" width="230" alt="沐光实验室">
+
 # 生死 27 秒 · 沐光实验室
 
 [打开六关互动挑战](https://heymulight.com/mulight-road-lab/)
